@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T02:03:41Z",
-  "generatedAtJst": "2026-11-29 11:03:41 JST",
+  "generatedAt": "2026-11-30T02:42:51Z",
+  "generatedAtJst": "2026-11-30 11:42:51 JST",
   "durationSeconds": 10.0,
   "summary": {
     "total": 169,
@@ -20,11 +20,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 3.0,
-      "icmpLatencyMs": 2.2,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 3.7,
+      "icmpLatencyMs": 1.8,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "1.0.0.2": {
@@ -32,11 +32,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 4.3,
-      "icmpLatencyMs": 2.48,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 3.9,
+      "icmpLatencyMs": 1.53,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "1.0.0.3": {
@@ -44,11 +44,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 6.7,
-      "icmpLatencyMs": 2.38,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 6.5,
+      "icmpLatencyMs": 1.62,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "1.1.1.1": {
@@ -56,11 +56,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 6.1,
-      "icmpLatencyMs": 1.81,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 3.4,
+      "icmpLatencyMs": 2.37,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "1.1.1.2": {
@@ -68,11 +68,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 3.5,
-      "icmpLatencyMs": 2.03,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 5.1,
+      "icmpLatencyMs": 1.65,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "1.1.1.3": {
@@ -80,11 +80,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 5.5,
-      "icmpLatencyMs": 2.02,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 3.9,
+      "icmpLatencyMs": 1.78,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "129.6.15.25": {
@@ -92,11 +92,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 12.3,
+      "latencyMs": 11.7,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "129.6.15.26": {
@@ -104,11 +104,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 12.4,
+      "latencyMs": 11.8,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "129.6.15.27": {
@@ -116,11 +116,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 12.7,
+      "latencyMs": 11.6,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "129.6.15.28": {
@@ -128,11 +128,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 12.1,
+      "latencyMs": 12.0,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "129.6.15.29": {
@@ -140,11 +140,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 12.6,
+      "latencyMs": 11.6,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "129.6.15.30": {
@@ -152,11 +152,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 12.0,
+      "latencyMs": 11.5,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.96.1": {
@@ -164,11 +164,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "NTP UDP/123",
-      "latencyMs": 40.1,
-      "icmpLatencyMs": 39.4,
-      "checkedAt": "2026-11-29T02:03:38Z",
-      "checkedAtJst": "2026-11-29 11:03:38 JST",
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "latencyMs": 41.7,
+      "icmpLatencyMs": 39.2,
+      "checkedAt": "2026-11-30T02:42:48Z",
+      "checkedAtJst": "2026-11-30 11:42:48 JST",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.96.2": {
@@ -176,11 +176,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "NTP UDP/123",
-      "latencyMs": 39.3,
-      "icmpLatencyMs": 39.4,
-      "checkedAt": "2026-11-29T02:03:38Z",
-      "checkedAtJst": "2026-11-29 11:03:38 JST",
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "latencyMs": 39.6,
+      "icmpLatencyMs": 39.1,
+      "checkedAt": "2026-11-30T02:42:48Z",
+      "checkedAtJst": "2026-11-30 11:42:48 JST",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.96.3": {
@@ -188,11 +188,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "NTP UDP/123",
-      "latencyMs": 39.9,
-      "icmpLatencyMs": 39.6,
-      "checkedAt": "2026-11-29T02:03:38Z",
-      "checkedAtJst": "2026-11-29 11:03:38 JST",
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "latencyMs": 39.7,
+      "icmpLatencyMs": 39.1,
+      "checkedAt": "2026-11-30T02:42:48Z",
+      "checkedAtJst": "2026-11-30 11:42:48 JST",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.96.4": {
@@ -200,11 +200,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "NTP UDP/123",
-      "latencyMs": 39.3,
-      "icmpLatencyMs": 39.4,
-      "checkedAt": "2026-11-29T02:03:38Z",
-      "checkedAtJst": "2026-11-29 11:03:38 JST",
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "latencyMs": 39.0,
+      "icmpLatencyMs": 39.1,
+      "checkedAt": "2026-11-30T02:42:48Z",
+      "checkedAtJst": "2026-11-30 11:42:48 JST",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.96.6": {
@@ -212,11 +212,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "NTP UDP/123",
-      "latencyMs": 41.8,
-      "icmpLatencyMs": 39.8,
-      "checkedAt": "2026-11-29T02:03:38Z",
-      "checkedAtJst": "2026-11-29 11:03:38 JST",
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "latencyMs": 39.0,
+      "icmpLatencyMs": 39.2,
+      "checkedAt": "2026-11-30T02:42:48Z",
+      "checkedAtJst": "2026-11-30 11:42:48 JST",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.97.1": {
@@ -224,11 +224,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 40.0,
+      "latencyMs": 41.1,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.97.2": {
@@ -236,11 +236,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 41.0,
+      "latencyMs": 41.4,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.97.3": {
@@ -248,11 +248,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 40.4,
+      "latencyMs": 39.6,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.97.4": {
@@ -260,11 +260,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 39.6,
+      "latencyMs": 41.3,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:38Z",
-      "checkedAtJst": "2026-11-29 11:03:38 JST",
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "checkedAt": "2026-11-30T02:42:48Z",
+      "checkedAtJst": "2026-11-30 11:42:48 JST",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ntp-stratum-1"
     },
     "132.163.97.6": {
@@ -272,11 +272,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "NTP UDP/123",
-      "latencyMs": 40.1,
+      "latencyMs": 39.8,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:38Z",
-      "checkedAtJst": "2026-11-29 11:03:38 JST",
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "checkedAt": "2026-11-30T02:42:48Z",
+      "checkedAtJst": "2026-11-30 11:42:48 JST",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ntp-stratum-1"
     },
     "149.112.112.10": {
@@ -284,11 +284,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 6.7,
-      "icmpLatencyMs": 1.76,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 4.1,
+      "icmpLatencyMs": 1.72,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "149.112.112.11": {
@@ -296,11 +296,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 10.3,
-      "icmpLatencyMs": 1.68,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 7.3,
+      "icmpLatencyMs": 1.8,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "149.112.112.112": {
@@ -308,11 +308,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 2.2,
-      "icmpLatencyMs": 1.62,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 3.6,
+      "icmpLatencyMs": 1.85,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "162.159.200.1": {
@@ -320,11 +320,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "NTP UDP/123",
-      "latencyMs": 2.2,
-      "icmpLatencyMs": 2.11,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 2.3,
+      "icmpLatencyMs": 1.62,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-3"
     },
     "162.159.200.123": {
@@ -332,11 +332,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "NTP UDP/123",
-      "latencyMs": 2.3,
-      "icmpLatencyMs": 1.92,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 2.2,
+      "icmpLatencyMs": 1.79,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ntp-stratum-3"
     },
     "170.247.170.2": {
@@ -344,11 +344,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 89.2,
-      "icmpLatencyMs": 91.1,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 90.2,
+      "icmpLatencyMs": 89.3,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "192.112.36.4": {
@@ -356,11 +356,11 @@
       "protocolStatus": "up",
       "icmpStatus": "down",
       "method": "Root DNS UDP/53",
-      "latencyMs": 34.0,
+      "latencyMs": 33.8,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "192.203.230.10": {
@@ -368,11 +368,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 2.2,
-      "icmpLatencyMs": 1.86,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 2.3,
+      "icmpLatencyMs": 1.65,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "192.33.4.12": {
@@ -380,11 +380,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 3.0,
-      "icmpLatencyMs": 2.94,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 3.1,
+      "icmpLatencyMs": 2.72,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "192.36.148.17": {
@@ -392,11 +392,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 2.4,
-      "icmpLatencyMs": 1.73,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 1.7,
+      "icmpLatencyMs": 1.23,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "192.5.5.241": {
@@ -404,11 +404,11 @@
       "protocolStatus": "down",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 2.9,
-      "icmpLatencyMs": 2.43,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 2.7,
+      "icmpLatencyMs": 2.08,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "truncated-response"
     },
     "192.58.128.30": {
@@ -416,11 +416,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 2.0,
-      "icmpLatencyMs": 2.63,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 1.7,
+      "icmpLatencyMs": 1.65,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "193.0.14.129": {
@@ -428,11 +428,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 25.0,
-      "icmpLatencyMs": 24.6,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 24.7,
+      "icmpLatencyMs": 24.2,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "198.41.0.4": {
@@ -440,11 +440,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 2.3,
-      "icmpLatencyMs": 2.92,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 3.2,
+      "icmpLatencyMs": 1.68,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "198.97.190.53": {
@@ -452,11 +452,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 5.6,
-      "icmpLatencyMs": 5.93,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 5.5,
+      "icmpLatencyMs": 5.32,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "199.7.83.42": {
@@ -464,11 +464,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 21.8,
-      "icmpLatencyMs": 19.3,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 21.9,
+      "icmpLatencyMs": 18.9,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "199.7.91.13": {
@@ -476,11 +476,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 3.8,
-      "icmpLatencyMs": 2.32,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 1.8,
+      "icmpLatencyMs": 2.01,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "2001:4860:4860::8844": {
@@ -492,7 +492,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:4860:4860::8888": {
@@ -504,7 +504,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:500:12::d0d": {
@@ -516,7 +516,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:500:1::53": {
@@ -528,7 +528,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:500:2::c": {
@@ -540,7 +540,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:500:2d::d": {
@@ -552,7 +552,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:500:2f::f": {
@@ -564,7 +564,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:500:9f::42": {
@@ -576,7 +576,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:500:a8::e": {
@@ -588,7 +588,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:503:ba3e::2:30": {
@@ -600,7 +600,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:503:c27::2:30": {
@@ -612,7 +612,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:7fd::1": {
@@ -624,7 +624,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:7fe::53": {
@@ -636,7 +636,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2001:dc3::35": {
@@ -648,7 +648,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "202.12.27.33": {
@@ -656,11 +656,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "Root DNS UDP/53",
-      "latencyMs": 65.1,
-      "icmpLatencyMs": 67.7,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "latencyMs": 68.2,
+      "icmpLatencyMs": 64.3,
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "dns-response"
     },
     "2606:1a40:1::0": {
@@ -672,7 +672,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::1": {
@@ -684,7 +684,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::2": {
@@ -696,7 +696,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::3": {
@@ -708,7 +708,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::32": {
@@ -720,7 +720,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::33": {
@@ -732,7 +732,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::35": {
@@ -744,7 +744,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::37": {
@@ -756,7 +756,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::38": {
@@ -768,7 +768,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::39": {
@@ -780,7 +780,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::4": {
@@ -792,7 +792,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::40": {
@@ -804,7 +804,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::41": {
@@ -816,7 +816,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::42": {
@@ -828,7 +828,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::44": {
@@ -840,7 +840,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::45": {
@@ -852,7 +852,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::46": {
@@ -864,7 +864,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::48": {
@@ -876,7 +876,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40:1::5": {
@@ -888,7 +888,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::0": {
@@ -900,7 +900,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::1": {
@@ -912,7 +912,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::2": {
@@ -924,7 +924,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::3": {
@@ -936,7 +936,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::32": {
@@ -948,7 +948,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::33": {
@@ -960,7 +960,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::35": {
@@ -972,7 +972,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::37": {
@@ -984,7 +984,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::38": {
@@ -996,7 +996,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::39": {
@@ -1008,7 +1008,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::4": {
@@ -1020,7 +1020,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::40": {
@@ -1032,7 +1032,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::41": {
@@ -1044,7 +1044,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::42": {
@@ -1056,7 +1056,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::44": {
@@ -1068,7 +1068,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::45": {
@@ -1080,7 +1080,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::46": {
@@ -1092,7 +1092,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::48": {
@@ -1104,7 +1104,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:1a40::5": {
@@ -1116,7 +1116,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:4700::1001": {
@@ -1128,7 +1128,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:4700::1002": {
@@ -1140,7 +1140,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:4700::1003": {
@@ -1152,7 +1152,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:4700::1111": {
@@ -1164,7 +1164,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:4700::1112": {
@@ -1176,7 +1176,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:4700::1113": {
@@ -1188,7 +1188,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:f1::1": {
@@ -1200,7 +1200,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2606:4700:f1::123": {
@@ -1212,7 +1212,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2610:20:6f15:15::25": {
@@ -1224,7 +1224,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2610:20:6f15:15::26": {
@@ -1236,7 +1236,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2610:20:6f15:15::27": {
@@ -1248,7 +1248,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2610:20:6f96:96::4": {
@@ -1260,7 +1260,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2610:20:6f96:96::6": {
@@ -1272,7 +1272,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2610:20:6f97:97::4": {
@@ -1284,7 +1284,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2610:20:6f97:97::6": {
@@ -1296,7 +1296,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:38Z",
+      "attemptedAt": "2026-11-30T02:42:48Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2620:fe::10": {
@@ -1308,7 +1308,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2620:fe::11": {
@@ -1320,7 +1320,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2620:fe::9": {
@@ -1332,7 +1332,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2620:fe::fe": {
@@ -1344,7 +1344,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2620:fe::fe:10": {
@@ -1356,7 +1356,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2620:fe::fe:11": {
@@ -1368,7 +1368,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2801:1b8:10::b": {
@@ -1380,7 +1380,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2a10:50c0::1:ff": {
@@ -1392,7 +1392,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2a10:50c0::2:ff": {
@@ -1404,7 +1404,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2a10:50c0::ad1:ff": {
@@ -1416,7 +1416,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2a10:50c0::ad2:ff": {
@@ -1428,7 +1428,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2a10:50c0::bad1:ff": {
@@ -1440,7 +1440,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "2a10:50c0::bad2:ff": {
@@ -1452,7 +1452,7 @@
       "icmpLatencyMs": null,
       "checkedAt": null,
       "checkedAtJst": null,
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "ipv6-runner-unavailable"
     },
     "76.76.10.0": {
@@ -1462,9 +1462,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.1": {
@@ -1474,9 +1474,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.2": {
@@ -1486,9 +1486,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.3": {
@@ -1498,9 +1498,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.32": {
@@ -1510,9 +1510,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.33": {
@@ -1522,9 +1522,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.35": {
@@ -1534,9 +1534,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.37": {
@@ -1546,9 +1546,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.10.38": {
@@ -1558,9 +1558,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.39": {
@@ -1570,9 +1570,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.4": {
@@ -1582,9 +1582,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.40": {
@@ -1594,9 +1594,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.10.41": {
@@ -1606,9 +1606,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.10.42": {
@@ -1618,9 +1618,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.10.44": {
@@ -1630,9 +1630,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.10.45": {
@@ -1642,9 +1642,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.10.46": {
@@ -1654,9 +1654,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.10.48": {
@@ -1666,9 +1666,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.10.5": {
@@ -1678,9 +1678,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.0": {
@@ -1690,9 +1690,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.1": {
@@ -1702,9 +1702,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.2": {
@@ -1714,9 +1714,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.3": {
@@ -1726,9 +1726,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.32": {
@@ -1738,9 +1738,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.33": {
@@ -1750,9 +1750,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.35": {
@@ -1762,9 +1762,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.37": {
@@ -1774,9 +1774,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.2.38": {
@@ -1786,9 +1786,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.39": {
@@ -1798,9 +1798,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.4": {
@@ -1810,9 +1810,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.40": {
@@ -1822,9 +1822,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.2.41": {
@@ -1834,9 +1834,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.2.42": {
@@ -1846,9 +1846,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.2.44": {
@@ -1858,9 +1858,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.2.45": {
@@ -1870,9 +1870,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.2.46": {
@@ -1882,9 +1882,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:36Z",
-      "checkedAtJst": "2026-11-29 11:03:36 JST",
-      "attemptedAt": "2026-11-29T02:03:36Z",
+      "checkedAt": "2026-11-30T02:42:46Z",
+      "checkedAtJst": "2026-11-30 11:42:46 JST",
+      "attemptedAt": "2026-11-30T02:42:46Z",
       "detail": "timeouterror"
     },
     "76.76.2.48": {
@@ -1894,9 +1894,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "76.76.2.5": {
@@ -1906,9 +1906,9 @@
       "method": "DNS UDP/53",
       "latencyMs": null,
       "icmpLatencyMs": null,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "timeouterror"
     },
     "8.8.4.4": {
@@ -1916,11 +1916,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 8.4,
-      "icmpLatencyMs": 2.03,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 8.3,
+      "icmpLatencyMs": 1.74,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "8.8.8.8": {
@@ -1928,11 +1928,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 11.0,
-      "icmpLatencyMs": 1.67,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 11.2,
+      "icmpLatencyMs": 1.32,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "9.9.9.10": {
@@ -1940,11 +1940,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 3.1,
-      "icmpLatencyMs": 2.06,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 5.5,
+      "icmpLatencyMs": 1.6,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "9.9.9.11": {
@@ -1952,11 +1952,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 7.7,
-      "icmpLatencyMs": 2.07,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 11.1,
+      "icmpLatencyMs": 1.4,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "9.9.9.9": {
@@ -1964,11 +1964,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 5.1,
-      "icmpLatencyMs": 2.0,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 2.3,
+      "icmpLatencyMs": 1.33,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "94.140.14.14": {
@@ -1976,11 +1976,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 22.4,
-      "icmpLatencyMs": 21.2,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 23.8,
+      "icmpLatencyMs": 22.2,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "94.140.14.140": {
@@ -1988,11 +1988,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 23.9,
-      "icmpLatencyMs": 21.3,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 22.2,
+      "icmpLatencyMs": 21.0,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "94.140.14.141": {
@@ -2000,11 +2000,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 23.4,
-      "icmpLatencyMs": 22.1,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 22.2,
+      "icmpLatencyMs": 23.7,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "94.140.14.15": {
@@ -2012,11 +2012,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 24.1,
+      "latencyMs": 22.0,
       "icmpLatencyMs": 20.3,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "94.140.15.15": {
@@ -2024,11 +2024,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 20.1,
-      "icmpLatencyMs": 20.5,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 20.6,
+      "icmpLatencyMs": 20.3,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     },
     "94.140.15.16": {
@@ -2036,11 +2036,11 @@
       "protocolStatus": "up",
       "icmpStatus": "up",
       "method": "DNS UDP/53",
-      "latencyMs": 23.3,
-      "icmpLatencyMs": 19.8,
-      "checkedAt": "2026-11-29T02:03:31Z",
-      "checkedAtJst": "2026-11-29 11:03:31 JST",
-      "attemptedAt": "2026-11-29T02:03:31Z",
+      "latencyMs": 24.2,
+      "icmpLatencyMs": 21.3,
+      "checkedAt": "2026-11-30T02:42:41Z",
+      "checkedAtJst": "2026-11-30 11:42:41 JST",
+      "attemptedAt": "2026-11-30T02:42:41Z",
       "detail": "dns-response"
     }
   }
